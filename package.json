@@ -1,0 +1,44 @@
+{
+	"name": "harness",
+	"author": "",
+	"type": "module",
+	"version": "1.0.0",
+	"description": "A lightweight autonomous coding agent",
+	"bin": {
+		"loop-lab": "./dist/index.js"
+	},
+	"scripts": {
+		"dev": "tsx src/index.ts",
+		"test": "vitest run",
+		"lint": "biome check",
+		"build": "tsup",
+		"typecheck": "tsc --noEmit"
+	},
+	"keywords": [
+		"ai",
+		"ai-engineering",
+		"harness",
+		"harness-engineering",
+		"agent",
+		"loop-lab",
+		"loop",
+		"lab",
+		"claude",
+		"agentic",
+		"autonomous",
+		"productivity",
+		"engineering",
+		"software"
+	],
+	"license": "MIT",
+	"packageManager": "pnpm@10.33.0",
+	"devDependencies": {
+		"@biomejs/biome": "2.4.11",
+		"@total-typescript/tsconfig": "^1.0.4",
+		"@types/node": "^25.6.0",
+		"tsup": "^8.5.1",
+		"tsx": "^4.21.0",
+		"typescript": "^6.0.2",
+		"vitest": "^4.1.4"
+	}
+}
